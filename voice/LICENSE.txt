@@ -1,0 +1,12 @@
+Ansagen in caller.bin / Voice clips in caller.bin
+
+Synthetisch erzeugt mit der Piper-Stimme "en_GB-northern_english_male-medium"
+(https://huggingface.co/rhasspy/piper-voices), trainiert mit dem Datensatz
+OpenSLR 83, "Crowdsourced high-quality UK and Ireland English Dialect speech data set"
+(http://www.openslr.org/83/), Lizenz CC BY-SA 4.0.
+
+Bearbeitet: Tempo, Tonhöhe, Klang, Hall, MP3-Kodierung.
+Diese Clips stehen ebenfalls unter CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Keine Nachbildung einer realen Person. / Not an imitation of a real person.
